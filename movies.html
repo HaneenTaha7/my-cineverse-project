@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse 🎥 - Explore Movies</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">CineVerse 🍿</div>
+        <nav>
+            <a href="index.html">Home 🏠</a>
+            <a href="movies.html" class="active">Explore Movies 🎥</a>
+            <a href="favorites.html">Watchlist ⭐</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="controls-section">
+            <h2>Explore Cinematic Masterpieces 🎞️</h2>
+            <div class="search-filter-box">
+                <input type="text" id="search-input" placeholder="Search movies by title... 🔍">
+                <select id="genre-filter">
+                    <option value="all">All Genres 🌐</option>
+                    <option value="Action">Action 🔥</option>
+                    <option value="Drama">Drama 🎭</option>
+                    <option value="Sci-Fi">Sci-Fi 🚀</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- شبكة عرض الأفلام الديناميكية بالـ JS -->
+        <section id="movies-grid" class="movies-grid">
+            <!-- الأفلام هتتعرض هنا تلقائياً -->
+        </section>
+    </main>
+
+    <footer>
+        <p>CineVerse Project &copy; 2026</p>
+    </footer>
+
+    <!-- ربط السكريبت الخاص بصفحة الأفلام -->
+    <script src="movies.js"></script>
+</body>
+</html>
